@@ -4,7 +4,7 @@
 
 Built for the TCC Hackathon 2026 (theme: *Solve Local Problems with Global Solutions*).
 
-- Live demo: `https://smartledgerai.netlify.app.`
+- Live demo: `https://smartledgerai.netlify.app`
 - Demo video: `[ADD YOUR PUBLIC VIDEO LINK HERE]`
 
 ## Team
