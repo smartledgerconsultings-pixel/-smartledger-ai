@@ -1,0 +1,11 @@
+{
+  "name": "smartledger-ai",
+  "version": "0.1.0",
+  "description": "WhatsApp messages in, accountant-checked books out. Built for the TCC Hackathon 2026.",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/core.test.js",
+    "start": "npx --yes serve ."
+  },
+  "license": "MIT"
+}
